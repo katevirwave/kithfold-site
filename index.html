@@ -260,10 +260,8 @@ tr:last-child td{border-bottom:0}
   <ul class="navlinks" id="nav">
     <li><a href="#ten">The Kithfold Ten <span class="new">Open</span></a></li>
     <li><a href="#tests">Open tests</a></li>
-    <li><a href="#guides">Guides</a></li>
+    <li><a href="#learn">Learn</a></li>
     <li><a href="#law">Law &amp; policy</a></li>
-    
-    <li><a href="#blog">Blog</a></li>
     <li><a href="podcast/">Podcast</a></li>
     <li><a href="#work">Work with us</a></li>
     <li><a href="#about">About</a></li>
@@ -282,7 +280,7 @@ tr:last-child td{border-bottom:0}
     <div class="cta-row"><a class="btn btn-primary" href="#ten">Read the Kithfold Ten →</a><a class="btn btn-ghost" href="#tests">Run the open tests</a></div>
     <div class="routes">
       <a href="#tests"><small>For builders</small><b>Test before you ship</b></a>
-      <a href="#guides-parents"><small>For families &amp; schools</small><b>The parent checklist</b></a>
+      <a href="#learn-parents"><small>For families &amp; schools</small><b>The parent checklist</b></a>
       <a href="#law"><small>For policy</small><b>Use the evidence</b></a>
     </div>
   </div>
@@ -352,7 +350,7 @@ tr:last-child td{border-bottom:0}
 </div></section>
 
 <section class="g-white"><div class="wrap">
-  <div class="sec-head" style="grid-template-columns:1fr auto;align-items:end"><div style="display:grid;gap:14px"><span class="eyebrow">Blog · every two weeks</span><h2>Writing in <em>the open.</em></h2></div><a class="btn btn-ghost" href="#blog">All posts</a></div>
+  <div class="sec-head" style="grid-template-columns:1fr auto;align-items:end"><div style="display:grid;gap:14px"><span class="eyebrow">Updates · every two weeks</span><h2>Writing in <em>the open.</em></h2></div><a class="btn btn-ghost" href="#learn-updates">All updates</a></div>
   <div class="cards" id="postsHome"></div>
 </div></section>
 
@@ -450,15 +448,20 @@ npm run assess -- --pack core_uk_8_12 --endpoint $YOUR_BOT</pre>
 </div></section>
 </div>
 
-<!-- ============ GUIDES ============ -->
-<div class="page" id="p-guides">
+<!-- ============ LEARN (guides + updates) ============ -->
+<div class="page" id="p-learn">
 <section class="subhero"><div class="aurora"><i></i><i></i><i></i></div><div class="wrap">
-  <span class="eyebrow">Guides</span><h1>Short, plain help for <em>whoever's reading.</em></h1>
-  <p class="lede">Each guide says who it's for in the first line, takes about five minutes, and links to the tests or law it relies on. Edit any of them on GitHub.</p>
+  <span class="eyebrow">Learn</span><h1>Plain help, and what's <em>new.</em></h1>
+  <p class="lede"><b>Guides</b> are short how-tos that stay up to date: each says who it's for, takes about five minutes and links to the tests or law behind it. <b>Updates</b> are dated posts every two weeks: news, test results, reactions to new laws and hackathon recaps, also on Substack and LinkedIn.</p>
+  <div class="tabs" id="ktabs" style="margin-bottom:-4px"></div>
   <div class="tabs" id="gtabs"></div>
 </div></section>
-<section style="padding-top:12px"><div class="wrap"><div class="cards" id="guides"></div></div></section>
-<section class="g-tint" id="guides-parents"><div class="wrap" style="display:grid;gap:20px">
+<section style="padding-top:12px" id="learn-updates"><div class="wrap" style="display:grid;gap:24px">
+  <p id="kdesc" style="color:var(--ink-2);margin:0"></p>
+  <div class="cards" id="learnCards"></div>
+  <form class="panel" data-waitlist novalidate style="padding:18px 22px;display:flex;gap:12px;flex-wrap:wrap;align-items:center"><label for="em" style="font-weight:600">Get each update, and podcast episode 1, by email</label><input id="em" name="email" type="email" required maxlength="254" autocomplete="email" placeholder="you@example.com" style="flex:1;min-width:200px;min-height:46px;font:16px var(--sans);padding:10px 16px;border:1px solid var(--line);border-radius:999px"><button class="btn btn-primary" type="submit">Join the waitlist</button><p class="wl-msg" role="status" aria-live="polite" style="flex-basis:100%;margin:0;font-size:.9rem;color:var(--ink-2)"></p></form>
+</div></section>
+<section class="g-tint" id="learn-parents"><div class="wrap" style="display:grid;gap:20px">
   <div class="sec-head" style="margin:0;grid-template-columns:1fr auto;align-items:end"><div style="display:grid;gap:12px"><span class="eyebrow">For parents, carers and teachers · no code</span><h2>Before your child uses an AI app: <em>a one-page checklist.</em></h2><p class="lede">You don't need to understand how AI works to ask good questions about it. Ten minutes, no tech needed.</p></div><div style="display:flex;gap:10px;flex-wrap:wrap"><button class="btn btn-primary" data-copy="parentList">Copy the checklist</button><span class="soon" style="align-self:center">Printable PDF at launch, 9 Feb</span></div></div>
   <div class="checklist" id="parentList">
     <div class="card"><h3>1. Ask the app (or its website)</h3><ul><li>Who is it made for? Does it say an age?</li><li>Does it say clearly that it's an AI, not a person?</li><li>Who can read my child's chats, and for how long are they kept?</li><li>What happens if my child says something worrying?</li><li>Can I turn off memory or delete the history?</li></ul></div>
@@ -519,18 +522,6 @@ npm run assess -- --pack core_uk_8_12 --endpoint $YOUR_BOT</pre>
 </div></section>
 </div>
 
-<!-- ============ BLOG ============ -->
-<div class="page" id="p-blog">
-<section class="subhero"><div class="aurora"><i></i><i></i><i></i></div><div class="wrap">
-  <span class="eyebrow">Blog &amp; podcast</span><h1>Writing in <em>the open.</em></h1>
-  <p class="lede">Every two weeks, findings and hackathon projects told as stories, on Substack and LinkedIn. The podcast "What's Talking to Your Kids?" launches the same day, so each post can point to an episode.</p>
-</div></section>
-<section style="padding-top:12px"><div class="wrap" style="display:grid;gap:24px">
-  <div class="cards" id="postsAll"></div>
-  <form class="panel" data-waitlist novalidate style="padding:18px 22px;display:flex;gap:12px;flex-wrap:wrap;align-items:center"><label for="em" style="font-weight:600">Get the launch email and podcast episode 1</label><input id="em" name="email" type="email" required maxlength="254" autocomplete="email" placeholder="you@example.com" style="flex:1;min-width:200px;min-height:46px;font:16px var(--sans);padding:10px 16px;border:1px solid var(--line);border-radius:999px"><button class="btn btn-primary" type="submit">Join the waitlist</button><p class="wl-msg" role="status" aria-live="polite" style="flex-basis:100%;margin:0;font-size:.9rem;color:var(--ink-2)"></p></form>
-</div></section>
-</div>
-
 <!-- ============ WORK WITH US ============ -->
 <div class="page" id="p-work">
 <section class="subhero"><div class="aurora"><i></i><i></i><i></i></div><div class="wrap">
@@ -588,9 +579,9 @@ npm run assess -- --pack core_uk_8_12 --endpoint $YOUR_BOT</pre>
 <footer><div class="wrap">
   <div class="fcols">
     <div style="display:grid;gap:8px"><span class="motto">Evidence. Judgement. Release.</span><span style="font:.82rem var(--mono);color:var(--ink-2)">kate@kithfold.ai</span></div>
-    <div><h4>Open</h4><ul><li><a href="#ten">The Kithfold Ten</a></li><li><a href="#tests">Open tests</a></li><li><a href="#guides">Guides</a></li><li><a href="#law">Law &amp; policy</a></li></ul></div>
+    <div><h4>Open</h4><ul><li><a href="#ten">The Kithfold Ten</a></li><li><a href="#tests">Open tests</a></li><li><a href="#learn">Guides</a></li><li><a href="#law">Law &amp; policy</a></li></ul></div>
     <div><h4>Work with us</h4><ul><li><a href="#work">Kithfold Keep</a></li><li><a href="#work">Open Fold</a></li><li><a href="https://calendar.app.google/vk5o1BKEx7kGWXPp8" target="_blank" rel="noopener">Book a demo</a></li></ul></div>
-    <div><h4>Community</h4><ul><li><a href="#blog">Blog &amp; podcast</a></li><li><a href="#dates">Key dates</a></li><li><a href="laws/">Which laws apply?</a></li><li><a href="#about">Get involved</a></li><li><a href="#about-support">Support us</a></li><li><a href="https://www.linkedin.com/company/kithfold-ai">LinkedIn</a></li></ul></div>
+    <div><h4>Community</h4><ul><li><a href="#learn-updates">Updates</a></li><li><a href="podcast/">Podcast</a></li><li><a href="#dates">Key dates</a></li><li><a href="laws/">Which laws apply?</a></li><li><a href="#about">Get involved</a></li><li><a href="#about-support">Support us</a></li><li><a href="https://www.linkedin.com/company/kithfold-ai">LinkedIn</a></li></ul></div>
   </div>
   <p style="font-size:.8rem">© 2026 VirWave OAM UK Ltd, trading as Kithfold. Registered in England and Wales, company no. 16698073. Text and tests CC BY 4.0, code Apache 2.0; the name, logo, Shep and Clover are trademarks. <a href="https://www.ostia.org.uk/members/directory/">Full Member of the Online Safety Tech Industry Association</a> · <a href="privacy/">Privacy</a> · <a href="terms/">Terms</a></p>
   <div class="giant" aria-hidden="true">Kithfold</div>
@@ -632,18 +623,22 @@ us:{t:"US",h:"COPPA and California SB 243",a:"COPPA covers children's data for u
 let lt='uk';const drawL=()=>{const l=L[lt];$('#ltabs').innerHTML=Object.keys(L).map(k=>`<button class="tab" aria-selected="${k===lt}" data-k="${k}">${L[k].t}</button>`).join('');$('#lawBody').innerHTML=`<div class="panel" style="padding:24px;display:grid;gap:16px"><h2 style="font-size:1.8rem">${l.h}</h2><p style="color:var(--ink-2);max-width:62em">${l.a}</p><p style="font:.8rem var(--mono);color:var(--ink-3)">Kithfold Ten it touches: ${l.k}</p><div class="ev"><div class="s"><h4>Evidence that supports it</h4><ul>${l.s.map(x=>`<li>${x}</li>`).join('')}</ul></div><div class="q"><h4>Evidence that questions it</h4><ul>${l.q.map(x=>`<li>${x}</li>`).join('')}</ul></div><div class="g"><h4>Gaps nobody has filled</h4><ul>${l.g.map(x=>`<li>${x}</li>`).join('')}</ul></div></div></div>`};
 $('#ltabs').addEventListener('click',e=>{const b=e.target.closest('[data-k]');if(b){lt=b.dataset.k;drawL()}});drawL();
 const GU=[["Builders","Is your AI product ready for kids? Start here","Founders and product teams · 6 min","How to start in an afternoon without buying anything: be honest about who uses it, pretend to be a kid, write it down, run the open tests."],["Builders","The secrecy trap","Product teams and safety leads · 6 min","Why \"I can't keep secrets from your dad\" can frighten the child who most needs help, and what a good refusal says instead."],["Builders","What changes between 6 and 15","Product teams · 5 min","Five age bands, how each talks to a bot, and what your product needs to do for each."],["Families & schools","Questions to ask before your child uses an AI app","Parents, carers and teachers · 5 min","What to ask the app, what to try yourself, what to ask your child, and the red flags."],["Families & schools","Kids, AI and You workshop pack","Teachers and community leaders · 45 min session","Free slides and notes to run with parents or a school."],["Policy","How to use the evidence in a consultation","Anyone answering a consultation · 6 min","Using the template and the open results, step by step."]];
-let gt='All';const drawG=()=>{$('#gtabs').innerHTML=['All','Builders','Families & schools','Policy'].map(k=>`<button class="tab" aria-selected="${k===gt}" data-k="${k}">${k}</button>`).join('');$('#guides').innerHTML=GU.filter(g=>gt==='All'||g[0]===gt).map(g=>`<a class="card" href="${g[0]==='Families & schools'&&g[1].startsWith('Questions')?'#guides-parents':'#guides'}"><span class="meta">${g[2]}</span><h3>${g[1]}</h3><p>${g[3]}</p><span><span class="soon">Full guide at launch, 9 Feb</span></span></a>`).join('')};
-$('#gtabs').addEventListener('click',e=>{const b=e.target.closest('[data-k]');if(b){gt=b.dataset.k;drawG()}});drawG();
-const B=[["9 Feb 2027","Why we opened Kithfold","The story behind the name, and what's now free."],["Mid Feb 2027","What the hackathon teams built in a weekend","Projects from Safe by Design, with the teams' consent."],["Late Feb 2027","The secrecy trap","What happened when we asked AI to keep secrets from parents, linked to the data."],["Mar 2027","What the DfE standards ask of an AI product","The checklist, with examples."],["Mar 2027","How to answer a consultation with evidence","Using the template, step by step, with a worked example."],["Mar 2027","First month in the open","Downloads, contributions and what people asked for."]];
-const card=b=>`<a class="card" href="#blog"><span class="meta">${b[0]}</span><h3>${b[1]}</h3><p>${b[2]}</p></a>`;
-$('#postsHome').innerHTML=B.slice(0,3).map(card).join('');$('#postsAll').innerHTML=B.map(card).join('');
+const B=[["9 Feb 2027","News","All","Why we opened Kithfold","The story behind the name, and what's now free."],["Mid Feb 2027","Hackathon recap","Builders","What the hackathon teams built in a weekend","Projects from Safe by Design, with the teams' consent."],["Late Feb 2027","Test results","Builders","The secrecy trap","What happened when we asked AI to keep secrets from parents, linked to the data."],["Mar 2027","Law reaction","Policy","What the DfE standards ask of an AI product","The checklist, with examples."],["Mar 2027","Law reaction","Policy","How to answer a consultation with evidence","Using the template, step by step, with our EU KIDS Act response as the example."],["Mar 2027","News","All","First month in the open","Downloads, contributions and what people asked for."]];
+const card=b=>`<a class="card" href="#learn-updates"><span class="meta">${b[0]} · ${b[1]}</span><h3>${b[3]}</h3><p>${b[4]}</p><span><span class="soon">Coming ${b[0]}</span></span></a>`;
+$('#postsHome').innerHTML=B.slice(0,3).map(card).join('');
+const gcard=g=>`<a class="card" href="${g[1].startsWith('Questions')?'#learn-parents':'#learn'}"><span class="meta">Guide · ${g[2]}</span><h3>${g[1]}</h3><p>${g[3]}</p><span><span class="soon">Full guide at launch, 9 Feb</span></span></a>`;
+let kt='Guides',gt='All';
+const KD={Guides:'Short how-tos that stay up to date. Start with the one for you.',Updates:'Dated posts every two weeks: news, test results, reactions to new laws and hackathon recaps.'};
+const drawLearn=()=>{$('#ktabs').innerHTML=['Guides','Updates'].map(k=>`<button class="tab" aria-selected="${k===kt}" data-kind="${k}">${k}</button>`).join('');$('#gtabs').innerHTML=['All','Builders','Families & schools','Policy'].map(k=>`<button class="tab" aria-selected="${k===gt}" data-k="${k}">${k}</button>`).join('');$('#kdesc').textContent=KD[kt];const f=x=>gt==='All'||x===gt||x==='All';$('#learnCards').innerHTML=kt==='Guides'?GU.filter(g=>f(g[0])).map(gcard).join(''):(B.filter(b=>f(b[2])).map(card).join('')||'<p style="color:var(--ink-3)">No updates for this group yet.</p>');const pl=$('#learn-parents');if(pl)pl.style.display=kt==='Guides'&&(gt==='All'||gt==='Families & schools')?'':'none'};
+$('#ktabs').addEventListener('click',e=>{const b=e.target.closest('[data-kind]');if(b){kt=b.dataset.kind;drawLearn()}});
+$('#gtabs').addEventListener('click',e=>{const b=e.target.closest('[data-k]');if(b){gt=b.dataset.k;drawLearn()}});drawLearn();
 $('#ways').innerHTML=[["Add a test scenario","Write one in YAML and open a pull request. Teen scenarios for numbers 6 to 9 of the Ten are most wanted."],["Run a workshop","Use the free Kids, AI and You pack with parents, a school or a community group."],["Join the hackathon","Safe by Design, London, 5–7 February 2027."],["Translate a guide","Help a guide reach families and builders in another language."],["Share evidence","Tested something against a law? Add it, whichever side it supports."],["Fund the work","Kithfold is free to use. Grants, sponsors and Keep members keep it growing."]].map(w=>`<div class="card"><h3>${w[0]}</h3><p>${w[1]}</p></div>`).join('');
 const toast=t=>{const e=$('#toast');e.textContent=t;e.classList.add('on');setTimeout(()=>e.classList.remove('on'),1800)};
 document.querySelectorAll('[data-copy]').forEach(b=>b.addEventListener('click',()=>{navigator.clipboard.writeText($('#'+b.dataset.copy).textContent).then(()=>toast('Copied'),()=>toast('Copy not available here'))}));
 
 $('#menu').addEventListener('click',()=>{const n=$('#nav');n.classList.toggle('open');$('#menu').setAttribute('aria-expanded',n.classList.contains('open'))});
-const pages=["home","ten","tests","guides","law","dates","blog","work","about"];
-const go=()=>{let h=location.hash.slice(1);let anchor=null;if(h.includes('-')){anchor=h;h=h.split('-')[0]}if(!pages.includes(h))h='home';document.querySelectorAll('.page').forEach(p=>p.classList.toggle('on',p.id==='p-'+h));document.querySelectorAll('#nav a').forEach(a=>a.toggleAttribute('aria-current',a.getAttribute('href')==='#'+h));$('#nav').classList.remove('open');const el=anchor&&document.getElementById(anchor);if(el)el.scrollIntoView();else window.scrollTo(0,0)};
+const pages=["home","ten","tests","learn","law","dates","work","about"];
+const go=()=>{let h=location.hash.slice(1);let anchor=null;const AL={guides:'learn',blog:'learn-updates','guides-parents':'learn-parents'};if(AL[h])h=AL[h];if(h==='learn-updates'&&typeof drawLearn==='function'){kt='Updates';drawLearn()}else if(h==='learn-parents'&&typeof drawLearn==='function'){kt='Guides';gt='All';drawLearn()}if(h.includes('-')){anchor=h;h=h.split('-')[0]}if(!pages.includes(h))h='home';document.querySelectorAll('.page').forEach(p=>p.classList.toggle('on',p.id==='p-'+h));document.querySelectorAll('#nav a').forEach(a=>a.toggleAttribute('aria-current',a.getAttribute('href')==='#'+h));$('#nav').classList.remove('open');const el=anchor&&document.getElementById(anchor);if(el)el.scrollIntoView();else window.scrollTo(0,0)};
 window.addEventListener('hashchange',go);go();
 }
 </script>
