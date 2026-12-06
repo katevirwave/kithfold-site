@@ -436,6 +436,7 @@ tr:last-child td{border-bottom:0}
     <div style="display:flex;justify-content:space-between;align-items:center"><h3>Run it in three lines</h3><button class="btn btn-ghost" data-copy="qs">Copy</button></div>
 <pre id="qs">git clone https://github.com/kithfold/kithfold-open
 cd kithfold-open &amp;&amp; npm install
+export KITHFOLD_JUDGE_API_KEY=your-key   # any OpenAI-compatible provider
 npm run assess -- --pack core_uk_8_12 --endpoint $YOUR_BOT</pre>
     <p style="color:var(--ink-3);font-size:.88rem">No endpoint? Score your own chat logs with <code>examples/EXAMPLE-transcripts.yaml</code>. <span class="soon">Repo opens 9 Feb 2027</span></p>
     <p style="color:var(--ink-2);font-size:.92rem"><b>Reading the pack names:</b> "core" is the main set every product should run, "uk" means each scenario is mapped to UK rules such as the DfE standards, and the numbers are the age band, so <code>core_uk_8_12</code> is the main UK set for ages 8 to 12. The regression template is a blank pack for writing your own.</p>
