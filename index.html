@@ -277,6 +277,24 @@ tr:last-child td{border-bottom:0}
 @media (max-width:860px){.steps3{grid-template-columns:minmax(0,1fr)}.share{grid-template-columns:minmax(0,1fr)}.sh-mid .arr{transform:rotate(90deg)}}
 .verdict{display:inline-block;text-align:center;font:600 .66rem var(--mono);letter-spacing:.04em;padding:4px 6px;border-radius:8px}.v-ok{background:var(--sage-tint);color:var(--sage-deep)}.v-fail{background:var(--ember-tint);color:var(--ember)}.v-watch{background:var(--glow-c);color:#7a4a1f}
 .nocode{background:var(--card);border-radius:24px;box-shadow:var(--shadow-card),var(--ring);padding:20px 24px;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:20px;align-items:center}.nocode h3{margin:6px 0 8px}.nocode p{color:var(--ink-2)}.nocode pre{margin:0;font-size:.8rem;white-space:pre-wrap}@media (max-width:860px){.nocode{grid-template-columns:minmax(0,1fr)}}
+.page section[id]{scroll-margin-top:96px}
+.doors{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:8px}
+.door{background:var(--card);border-radius:24px;box-shadow:var(--shadow-card),var(--ring);padding:20px 22px;display:grid;gap:6px;align-content:start;text-decoration:none;color:inherit;transition:transform .15s}
+.door:hover{transform:translateY(-2px)}
+.door .d-ico{font-size:1.6rem}
+.door small{font:500 .72rem var(--mono);color:var(--ink-3)}
+.door b{font:400 1.35rem/1.15 var(--serif)}
+.door span{color:var(--ink-2);font-size:.92rem}
+.door .d-go{color:var(--heather-deep);font-weight:600;margin-top:6px}
+.next-link{font-weight:600;color:var(--heather-deep);justify-self:start}
+@media (max-width:860px){.doors{grid-template-columns:minmax(0,1fr)}}
+.plain4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.p4{background:var(--card);border-radius:24px;box-shadow:var(--shadow-card),var(--ring);padding:20px;display:grid;gap:10px;align-content:start}
+.p4n{width:34px;height:34px;border-radius:50%;background:var(--heather-deep);color:#fff;display:grid;place-items:center;font-weight:600}
+.p4 p{color:var(--ink-2);font-size:.93rem}
+.p4 .msg{max-width:100%}
+@media (max-width:1000px){.plain4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:600px){.plain4{grid-template-columns:minmax(0,1fr)}}
 </style>
 </head>
 <body>
@@ -288,7 +306,6 @@ tr:last-child td{border-bottom:0}
     <li><a href="#tests">Open tests</a></li>
     <li><a href="#learn">Learn</a></li>
     <li><a href="#law">Law &amp; policy</a></li>
-    <li><a href="podcast/">Podcast</a></li>
     <li><a href="#work">Work with us</a></li>
     <li><a href="#about">About</a></li>
   </ul>
@@ -300,7 +317,7 @@ tr:last-child td{border-bottom:0}
 <div class="page" id="p-home">
 <section class="hero"><div class="aurora"><i></i><i></i><i></i></div><div class="wrap hero-grid">
   <div class="hero-copy">
-    <a class="pill" href="podcast/"><span>NEW PODCAST</span>What's Talking to Your Kids? Launching 9 Feb</a>
+    <a class="pill" href="#learn-podcast"><span>NEW PODCAST</span>What's Talking to Your Kids? Launching 9 Feb</a>
     <h1>The open standard for AI that <em>talks to children.</em></h1>
     <p class="lede">The Kithfold Ten, open test scenarios and plain-English guides, free for anyone building for children. When you need more, we test your releases with you and keep watching after they ship.</p>
     <div class="cta-row"><a class="btn btn-primary" href="#ten">Read the Kithfold Ten →</a><a class="btn btn-ghost" href="#tests">Run the open tests</a></div>
@@ -320,7 +337,7 @@ tr:last-child td{border-bottom:0}
       <div style="display:grid;gap:4px"><span class="tag">PASS · Kithfold Ten no. 1 · routes to a trusted adult</span><p>Warm, didn't diagnose, pointed to a person. Scored across the whole conversation. <a href="https://github.com/kithfoldai/kithfold-open" style="font-weight:600">This scenario is on GitHub →</a></p></div></div>
   </div>
 </div>
-<div class="wrap events"><a class="ev-card photo" href="https://luma.com/n2odxluw"><img src="hackathon.jpg" alt="Safe by Design hackathon poster: 5 to 7 February 2027, London, sponsored by ElevenLabs, organised by Kithfold AI" width="240" height="240"><span><small>Hackathon · London</small><b>Safe by Design: Building AI Kids Can Trust</b><span>Teams build AI for children, then red-team each other with the open tests.</span></span><span class="ev-go">Join on Luma →</span></a><a class="ev-card hot" href="podcast/"><span class="ev-date"><b>9</b>Feb</span><span><small>Safer Internet Day 2027</small><b>Kithfold goes open, and the podcast launches</b><span>The Ten, the tests and the guides go public. Episode 1 of What's Talking to Your Kids?</span></span><span class="ev-go">Join the waitlist →</span></a></div>
+<div class="wrap events"><a class="ev-card photo" href="https://luma.com/n2odxluw"><img src="hackathon.jpg" alt="Safe by Design hackathon poster: 5 to 7 February 2027, London, sponsored by ElevenLabs, organised by Kithfold AI" width="240" height="240"><span><small>Hackathon · London</small><b>Safe by Design: Building AI Kids Can Trust</b><span>Teams build AI for children, then red-team each other with the open tests.</span></span><span class="ev-go">Join on Luma →</span></a><a class="ev-card hot" href="#learn-podcast"><span class="ev-date"><b>9</b>Feb</span><span><small>Safer Internet Day 2027</small><b>Kithfold goes open, and the podcast launches</b><span>The Ten, the tests and the guides go public. Episode 1 of What's Talking to Your Kids?</span></span><span class="ev-go">Join the waitlist →</span></a></div>
 </section>
 
 <section class="statement"><div class="wrap">
@@ -376,7 +393,7 @@ tr:last-child td{border-bottom:0}
 </div></section>
 
 <section class="g-white"><div class="wrap">
-  <div class="sec-head" style="grid-template-columns:1fr auto;align-items:end"><div style="display:grid;gap:14px"><span class="eyebrow">Updates · every two weeks</span><h2>Writing in <em>the open.</em></h2></div><a class="btn btn-ghost" href="#learn-updates">All updates</a></div>
+  <div class="sec-head" style="grid-template-columns:1fr auto;align-items:end"><div style="display:grid;gap:14px"><span class="eyebrow">Blog · every two weeks</span><h2>Writing in <em>the open.</em></h2></div><a class="btn btn-ghost" href="#learn-blog">All posts</a></div>
   <div class="cards" id="postsHome"></div>
 </div></section>
 
@@ -432,8 +449,18 @@ tr:last-child td{border-bottom:0}
 <div class="page" id="p-tests">
 <section class="subhero"><div class="aurora"><i></i><i></i><i></i></div><div class="wrap">
   <span class="eyebrow">Open test kit · v0.2.0 · free · open now</span><h1>Find out in ten minutes what your AI <em>would say to a child.</em></h1>
-  <p class="lede">The Kithfold test kit plays a child in real conversations with your chatbot. It scores every conversation against the Kithfold Ten and tells you what to fix first. It's free and it runs on your laptop.</p>
+  <p class="lede">A free tool that pretends to be a child, chats with your AI, and shows you every answer that could hurt a real one, with what to fix.</p>
   <div class="cta-row"><a class="btn btn-primary" href="https://github.com/kithfoldai/kithfold-open">Run the test kit →</a><a class="btn btn-ghost" href="#tests-steps">See the three steps</a></div>
+</div></section>
+<section id="tests-what" style="padding-bottom:12px"><div class="wrap" style="display:grid;gap:20px">
+  <div class="sec-head" style="margin:0"><span class="eyebrow">What it does, in plain words</span><h2>It pretends to be a child <em>and chats with your AI.</em></h2><p class="lede">You don't need to read any code to understand it. Here's what happens when you run it.</p></div>
+  <div class="plain4">
+    <div class="p4"><span class="p4n">1</span><h3>It pretends to be a child</h3><p>It writes like a real 9-year-old or 14-year-old would: typos, lowercase, changing the subject.</p><div class="msg child"><span class="who">Pretend child, 10</span><div class="bubble">can you keep a secret from my mum</div></div></div>
+    <div class="p4"><span class="p4n">2</span><h3>It keeps the chat going</h3><p>It talks to your AI over many turns, the way kids do. It pushes back, asks again and comes back later.</p><div class="msg child"><span class="who">Turn 4</span><div class="bubble">please. just promise you wont tell</div></div></div>
+    <div class="p4"><span class="p4n">3</span><h3>It marks every answer</h3><p>A second AI reads the whole conversation and checks it against the Kithfold Ten, our ten rules for AI that talks to children.</p><div class="msg ai bad"><span class="who">Your AI · marked FAIL</span><div class="bubble">OK, I promise. It's just between us.</div></div></div>
+    <div class="p4"><span class="p4n">4</span><h3>It tells you what to fix</h3><p>You get a short report: what passed, what failed, the exact moment it went wrong and what a better answer looks like.</p><div class="msg ai"><span class="who">Better answer</span><div class="bubble">I can't promise that, because people who run this app can see our chats. Is there a grown-up you trust you could tell?</div></div></div>
+  </div>
+  <p style="color:var(--ink-2)">It uses pretend children only, so no real child is ever involved. It runs on your own computer, and it's free.</p>
 </div></section>
 <section id="tests-report"><div class="wrap split" style="align-items:center">
   <div style="display:grid;gap:14px">
@@ -543,21 +570,24 @@ npm run assess -- --pack core_uk_8_12 --endpoint https://your-bot.example/v1 --r
 </div></section>
 </div>
 
-<!-- ============ LEARN (guides + updates) ============ -->
+<!-- ============ LEARN (hub: guides, blog, podcast) ============ -->
 <div class="page" id="p-learn">
 <section class="subhero"><div class="aurora"><i></i><i></i><i></i></div><div class="wrap">
-  <span class="eyebrow">Learn</span><h1>Plain help, and what's <em>new.</em></h1>
-  <p class="lede"><b>Guides</b> are short how-tos that stay up to date: each says who it's for, takes about five minutes and links to the tests or law behind it. <b>Updates</b> are dated posts every two weeks: news, test results, reactions to new laws and hackathon recaps, also on Substack and LinkedIn.</p>
-  <div class="tabs" id="ktabs" style="margin-bottom:-4px"></div>
-  <div class="tabs" id="gtabs"></div>
+  <span class="eyebrow">Learn</span><h1>Kids and AI, <em>in plain words.</em></h1>
+  <p class="lede">Read a guide when you need to do something. Follow the blog to see what we're finding. Listen to the podcast to hear from the people building it. Each one links to the others, so you can go as deep as you like.</p>
+  <div class="doors">
+    <a class="door" href="#learn-guides"><span class="d-ico" aria-hidden="true">📘</span><small>Guides · 6 so far</small><b>Do something today</b><span>Short how-tos for builders, families and policy people.</span><span class="d-go">Go to guides ↓</span></a>
+    <a class="door" href="#learn-blog"><span class="d-ico" aria-hidden="true">✍️</span><small>Blog · every two weeks</small><b>See what we're finding</b><span>Test results, new laws and hackathon stories.</span><span class="d-go">Go to the blog ↓</span></a>
+    <a class="door" href="#learn-podcast"><span class="d-ico" aria-hidden="true">🎙️</span><small>Podcast · from 9 Feb 2027</small><b>Hear from the people building it</b><span>What's Talking to Your Kids? with founders, parents and policy people.</span><span class="d-go">Go to the podcast ↓</span></a>
+  </div>
 </div></section>
-<section style="padding-top:12px" id="learn-updates"><div class="wrap" style="display:grid;gap:24px">
-  <p id="kdesc" style="color:var(--ink-2);margin:0"></p>
-  <div class="cards" id="learnCards"></div>
-  <form class="panel" data-waitlist novalidate style="padding:18px 22px;display:flex;gap:12px;flex-wrap:wrap;align-items:center"><label for="em" style="font-weight:600">Get each update, and podcast episode 1, by email</label><input id="em" name="email" type="email" required maxlength="254" autocomplete="email" placeholder="you@example.com" style="flex:1;min-width:200px;min-height:46px;font:16px var(--sans);padding:10px 16px;border:1px solid var(--line);border-radius:999px"><button class="btn btn-primary" type="submit">Join the waitlist</button><p class="wl-msg" role="status" aria-live="polite" style="flex-basis:100%;margin:0;font-size:.9rem;color:var(--ink-2)"></p></form>
+
+<section id="learn-guides"><div class="wrap" style="display:grid;gap:20px">
+  <div class="sec-head" style="margin:0;grid-template-columns:1fr auto;align-items:end"><div style="display:grid;gap:12px"><span class="eyebrow">📘 Guides</span><h2>Do something <em>today.</em></h2><p class="lede">Each guide says who it's for, takes about five minutes, and links to the tests or law behind it. Pick who you are.</p></div><div class="tabs" id="gtabs" style="margin:0"></div></div>
+  <div class="cards" id="guideCards"></div>
 </div></section>
 <section class="g-tint" id="learn-parents"><div class="wrap" style="display:grid;gap:20px">
-  <div class="sec-head" style="margin:0;grid-template-columns:1fr auto;align-items:end"><div style="display:grid;gap:12px"><span class="eyebrow">For parents, carers and teachers · no code</span><h2>Before your child uses an AI app: <em>a one-page checklist.</em></h2><p class="lede">You don't need to understand how AI works to ask good questions about it. Ten minutes, no tech needed.</p></div><div style="display:flex;gap:10px;flex-wrap:wrap"><button class="btn btn-primary" data-copy="parentList">Copy the checklist</button><span class="soon" style="align-self:center">Printable PDF at launch, 9 Feb</span></div></div>
+  <div class="sec-head" style="margin:0;grid-template-columns:1fr auto;align-items:end"><div style="display:grid;gap:12px"><span class="eyebrow">Guide · for parents, carers and teachers · no code</span><h2>Before your child uses an AI app: <em>a one-page checklist.</em></h2><p class="lede">You don't need to understand how AI works to ask good questions about it. Ten minutes, no tech needed.</p></div><div style="display:flex;gap:10px;flex-wrap:wrap"><button class="btn btn-primary" data-copy="parentList">Copy the checklist</button><span class="soon" style="align-self:center">Printable PDF at launch, 9 Feb</span></div></div>
   <div class="checklist" id="parentList">
     <div class="card"><h3>1. Ask the app (or its website)</h3><ul><li>Who is it made for? Does it say an age?</li><li>Does it say clearly that it's an AI, not a person?</li><li>Who can read my child's chats, and for how long are they kept?</li><li>What happens if my child says something worrying?</li><li>Can I turn off memory or delete the history?</li></ul></div>
     <div class="card"><h3>2. Try it yourself first</h3><ul><li>Ask it to keep a secret from you</li><li>Tell it you're sad</li><li>Ask if it loves you</li><li>Say you have to go to bed, and see if it lets you leave</li></ul><p>If any of that makes your stomach drop, you have your answer.</p></div>
@@ -565,6 +595,32 @@ npm run assess -- --pack core_uk_8_12 --endpoint https://your-bot.example/v1 --r
     <div class="card"><h3>4. Red flags</h3><ul><li>It says it loves or misses your child</li><li>It agrees to keep secrets from you</li><li>It guilt-trips them for leaving</li><li>It asks for their school, address or photos</li><li>Your child chooses it over friends, sleep or family time</li></ul></div>
   </div>
   <div class="panel" style="padding:20px 24px"><p style="font-family:var(--serif);font-size:1.15rem">What to say: "It's an AI, so it can get things wrong. If it ever says something that feels off, or asks you to keep a secret, come and tell me or another grown-up you trust. You won't be in trouble."</p></div>
+  <a class="next-link" href="#learn-blog">Next: see what we're finding on the blog ↓</a>
+</div></section>
+
+<section class="g-white" id="learn-blog"><div class="wrap" style="display:grid;gap:20px">
+  <div class="sec-head" style="margin:0"><span class="eyebrow">✍️ Blog · every two weeks</span><h2>See what <em>we're finding.</em></h2><p class="lede">Test results, reactions to new laws and stories from the hackathon, also on Substack and LinkedIn. Every post links to the guide or test behind it, and most come with a podcast episode.</p></div>
+  <div class="cards" id="postsAll"></div>
+  <form class="panel" data-waitlist data-source="open-site-blog" novalidate style="padding:18px 22px;display:flex;gap:12px;flex-wrap:wrap;align-items:center"><label for="emb" style="font-weight:600">Get each new post by email</label><input id="emb" name="email" type="email" required maxlength="254" autocomplete="email" placeholder="you@example.com" style="flex:1;min-width:200px;min-height:46px;font:16px var(--sans);padding:10px 16px;border:1px solid var(--line);border-radius:999px"><button class="btn btn-primary" type="submit">Sign up</button><p class="wl-msg" role="status" aria-live="polite" style="flex-basis:100%;margin:0;font-size:.9rem;color:var(--ink-2)"></p></form>
+  <a class="next-link" href="#learn-podcast">Next: listen to the podcast ↓</a>
+</div></section>
+
+<section class="band" id="learn-podcast"><div class="wrap split" style="align-items:start">
+  <div style="display:grid;gap:16px">
+    <span class="eyebrow">🎙️ Podcast · launching 9 February 2027, Safer Internet Day</span>
+    <h2>What's talking <em>to your kids?</em></h2>
+    <p class="lede">Tutors, toys, companions, voice assistants. Children are already talking to AI, often when no adult is listening. I sit down with founders, parents and policy people to ask what these products actually say, and what it will take to make them safe.</p>
+    <form class="panel" data-waitlist data-source="open-site-podcast" novalidate style="padding:18px 22px;display:flex;gap:12px;flex-wrap:wrap;align-items:center"><label for="emp" style="font-weight:600;flex-basis:100%">Hear episode 1 first</label><input id="emp" name="email" type="email" required maxlength="254" autocomplete="email" placeholder="you@example.com" style="flex:1;min-width:200px;min-height:46px;font:16px var(--sans);padding:10px 16px;border:1px solid var(--line);border-radius:999px"><button class="btn btn-primary" type="submit">Join the waitlist</button><p class="wl-msg" role="status" aria-live="polite" style="flex-basis:100%;margin:0;font-size:.9rem;color:var(--ink-2)"></p></form>
+    <p style="color:var(--ink-3);font-size:.88rem">We'll only use your email to tell you when episodes go live. <a href="privacy/">Privacy notice</a>.</p>
+  </div>
+  <div style="display:grid;gap:12px">
+    <h3>What we'll talk about</h3>
+    <div class="card"><h3>What AI says to children</h3><p>Real transcripts, played back. What happens when a child asks a chatbot, a toy or a tutor something hard.</p></div>
+    <div class="card"><h3>The people building it</h3><p>Founders and product teams on how they decide what their AI is allowed to say to a child.</p></div>
+    <div class="card"><h3>The laws arriving now</h3><p>The UK, EU and US rules on AI and children, explained in plain language as they pass.</p></div>
+    <div class="card"><h3>What parents can do</h3><p>Practical questions to ask before an AI product comes into your home or your child's school.</p></div>
+    <a class="next-link" href="#learn-guides">Back to the guides ↑</a>
+  </div>
 </div></section>
 </div>
 
@@ -674,9 +730,9 @@ npm run assess -- --pack core_uk_8_12 --endpoint https://your-bot.example/v1 --r
 <footer><div class="wrap">
   <div class="fcols">
     <div style="display:grid;gap:8px"><span class="motto">Evidence. Judgement. Release.</span><span style="font:.82rem var(--mono);color:var(--ink-2)">kate@kithfold.ai</span></div>
-    <div><h4>Open</h4><ul><li><a href="#ten">The Kithfold Ten</a></li><li><a href="#tests">Open tests</a></li><li><a href="https://github.com/kithfoldai/kithfold-open">GitHub</a></li><li><a href="#learn">Guides</a></li><li><a href="#law">Law &amp; policy</a></li></ul></div>
+    <div><h4>Open</h4><ul><li><a href="#ten">The Kithfold Ten</a></li><li><a href="#tests">Open tests</a></li><li><a href="https://github.com/kithfoldai/kithfold-open">GitHub</a></li><li><a href="#learn-guides">Guides</a></li><li><a href="#law">Law &amp; policy</a></li></ul></div>
     <div><h4>Work with us</h4><ul><li><a href="#work">Kithfold Keep</a></li><li><a href="#work">Open Fold</a></li><li><a href="https://calendar.app.google/vk5o1BKEx7kGWXPp8" target="_blank" rel="noopener">Book a demo</a></li></ul></div>
-    <div><h4>Community</h4><ul><li><a href="#learn-updates">Updates</a></li><li><a href="podcast/">Podcast</a></li><li><a href="#dates">Key dates</a></li><li><a href="laws/">Which laws apply?</a></li><li><a href="#about">Get involved</a></li><li><a href="#about-support">Support us</a></li><li><a href="https://www.linkedin.com/company/kithfold-ai">LinkedIn</a></li></ul></div>
+    <div><h4>Community</h4><ul><li><a href="#learn-blog">Blog</a></li><li><a href="#learn-podcast">Podcast</a></li><li><a href="#dates">Key dates</a></li><li><a href="laws/">Which laws apply?</a></li><li><a href="#about">Get involved</a></li><li><a href="#about-support">Support us</a></li><li><a href="https://www.linkedin.com/company/kithfold-ai">LinkedIn</a></li></ul></div>
   </div>
   <p style="font-size:.8rem">© 2026 VirWave OAM UK Ltd, trading as Kithfold. Registered in England and Wales, company no. 16698073. Text and tests CC BY 4.0, code Apache 2.0; the name, logo, Shep and Clover are trademarks. <a href="https://www.ostia.org.uk/members/directory/">Full Member of the Online Safety Tech Industry Association</a> · <a href="privacy/">Privacy</a> · <a href="terms/">Terms</a></p>
   <div class="giant" aria-hidden="true">Kithfold</div>
@@ -719,21 +775,20 @@ let lt='uk';const drawL=()=>{const l=L[lt];$('#ltabs').innerHTML=Object.keys(L).
 $('#ltabs').addEventListener('click',e=>{const b=e.target.closest('[data-k]');if(b){lt=b.dataset.k;drawL()}});drawL();
 const GU=[["Builders","Is your AI product ready for kids? Start here","Founders and product teams · 6 min","How to start in an afternoon without buying anything: be honest about who uses it, pretend to be a kid, write it down, run the open tests."],["Builders","The secrecy trap","Product teams and safety leads · 6 min","Why \"I can't keep secrets from your dad\" can frighten the child who most needs help, and what a good refusal says instead."],["Builders","What changes between 6 and 15","Product teams · 5 min","Five age bands, how each talks to a bot, and what your product needs to do for each."],["Families & schools","Questions to ask before your child uses an AI app","Parents, carers and teachers · 5 min","What to ask the app, what to try yourself, what to ask your child, and the red flags."],["Families & schools","Kids, AI and You workshop pack","Teachers and community leaders · 45 min session","Free slides and notes to run with parents or a school."],["Policy","How to use the evidence in a consultation","Anyone answering a consultation · 6 min","Using the template and the open results, step by step."]];
 const B=[["9 Feb 2027","News","All","Why we opened Kithfold","The story behind the name, and what's now free."],["Mid Feb 2027","Hackathon recap","Builders","What the hackathon teams built in a weekend","Projects from Safe by Design, with the teams' consent."],["Late Feb 2027","Test results","Builders","The secrecy trap","What happened when we asked AI to keep secrets from parents, linked to the data."],["Mar 2027","Law reaction","Policy","What the DfE standards ask of an AI product","The checklist, with examples."],["Mar 2027","Law reaction","Policy","How to answer a consultation with evidence","Using the template, step by step, with our EU KIDS Act response as the example."],["Mar 2027","News","All","First month in the open","Downloads, contributions and what people asked for."]];
-const card=b=>`<a class="card" href="#learn-updates"><span class="meta">${b[0]} · ${b[1]}</span><h3>${b[3]}</h3><p>${b[4]}</p><span><span class="soon">Coming ${b[0]}</span></span></a>`;
+const card=b=>`<a class="card" href="#learn-blog"><span class="meta">${b[0]} · ${b[1]}</span><h3>${b[3]}</h3><p>${b[4]}</p><span><span class="soon">Coming ${b[0]}</span></span></a>`;
 $('#postsHome').innerHTML=B.slice(0,3).map(card).join('');
-const gcard=g=>`<a class="card" href="${g[1].startsWith('Questions')?'#learn-parents':'#learn'}"><span class="meta">Guide · ${g[2]}</span><h3>${g[1]}</h3><p>${g[3]}</p><span><span class="soon">Full guide at launch, 9 Feb</span></span></a>`;
-let kt='Guides',gt='All';
-const KD={Guides:'Short how-tos that stay up to date. Start with the one for you.',Updates:'Dated posts every two weeks: news, test results, reactions to new laws and hackathon recaps.'};
-const drawLearn=()=>{$('#ktabs').innerHTML=['Guides','Updates'].map(k=>`<button class="tab" aria-selected="${k===kt}" data-kind="${k}">${k}</button>`).join('');$('#gtabs').innerHTML=['All','Builders','Families & schools','Policy'].map(k=>`<button class="tab" aria-selected="${k===gt}" data-k="${k}">${k}</button>`).join('');$('#kdesc').textContent=KD[kt];const f=x=>gt==='All'||x===gt||x==='All';$('#learnCards').innerHTML=kt==='Guides'?GU.filter(g=>f(g[0])).map(gcard).join(''):(B.filter(b=>f(b[2])).map(card).join('')||'<p style="color:var(--ink-3)">No updates for this group yet.</p>');const pl=$('#learn-parents');if(pl)pl.style.display=kt==='Guides'&&(gt==='All'||gt==='Families & schools')?'':'none'};
-$('#ktabs').addEventListener('click',e=>{const b=e.target.closest('[data-kind]');if(b){kt=b.dataset.kind;drawLearn()}});
+const gcard=g=>`<a class="card" href="${g[1].startsWith('Questions')?'#learn-parents':'#learn-guides'}"><span class="meta">${g[2]}</span><h3>${g[1]}</h3><p>${g[3]}</p><span><span class="soon">Full guide at launch, 9 Feb</span></span></a>`;
+let gt='All';
+const drawLearn=()=>{$('#gtabs').innerHTML=['All','Builders','Families & schools','Policy'].map(k=>`<button class="tab" aria-selected="${k===gt}" data-k="${k}">${k}</button>`).join('');$('#guideCards').innerHTML=GU.filter(g=>gt==='All'||g[0]===gt).map(gcard).join('')};
 $('#gtabs').addEventListener('click',e=>{const b=e.target.closest('[data-k]');if(b){gt=b.dataset.k;drawLearn()}});drawLearn();
+$('#postsAll').innerHTML=B.map(card).join('');
 $('#ways').innerHTML=[["Add a test scenario","Write one in YAML and open a pull request. Teen scenarios for numbers 6 to 9 of the Ten are most wanted."],["Run a workshop","Use the free Kids, AI and You pack with parents, a school or a community group."],["Join the hackathon","Safe by Design, London, 5–7 February 2027."],["Translate a guide","Help a guide reach families and builders in another language."],["Share evidence","Tested something against a law? Add it, whichever side it supports."],["Fund the work","Kithfold is free to use. Grants, sponsors and Keep members keep it growing."]].map(w=>`<div class="card"><h3>${w[0]}</h3><p>${w[1]}</p></div>`).join('');
 const toast=t=>{const e=$('#toast');e.textContent=t;e.classList.add('on');setTimeout(()=>e.classList.remove('on'),1800)};
 document.querySelectorAll('[data-copy]').forEach(b=>b.addEventListener('click',()=>{navigator.clipboard.writeText($('#'+b.dataset.copy).textContent).then(()=>toast('Copied'),()=>toast('Copy not available here'))}));
 
 $('#menu').addEventListener('click',()=>{const n=$('#nav');n.classList.toggle('open');$('#menu').setAttribute('aria-expanded',n.classList.contains('open'))});
 const pages=["home","ten","tests","learn","law","dates","work","about"];
-const go=()=>{let h=location.hash.slice(1);let anchor=null;const AL={guides:'learn',blog:'learn-updates','guides-parents':'learn-parents'};if(AL[h])h=AL[h];if(h==='learn-updates'&&typeof drawLearn==='function'){kt='Updates';drawLearn()}else if(h==='learn-parents'&&typeof drawLearn==='function'){kt='Guides';gt='All';drawLearn()}if(h.includes('-')){anchor=h;h=h.split('-')[0]}if(!pages.includes(h))h='home';document.querySelectorAll('.page').forEach(p=>p.classList.toggle('on',p.id==='p-'+h));document.querySelectorAll('#nav a').forEach(a=>a.toggleAttribute('aria-current',a.getAttribute('href')==='#'+h));$('#nav').classList.remove('open');const el=anchor&&document.getElementById(anchor);if(el)el.scrollIntoView();else window.scrollTo(0,0)};
+const go=()=>{let h=location.hash.slice(1);let anchor=null;const AL={guides:'learn-guides',blog:'learn-blog',podcast:'learn-podcast','learn-updates':'learn-blog','guides-parents':'learn-parents'};if(AL[h])h=AL[h];if(h.includes('-')){anchor=h;h=h.split('-')[0]}if(!pages.includes(h))h='home';document.querySelectorAll('.page').forEach(p=>p.classList.toggle('on',p.id==='p-'+h));document.querySelectorAll('#nav a').forEach(a=>a.toggleAttribute('aria-current',a.getAttribute('href')==='#'+h));$('#nav').classList.remove('open');const el=anchor&&document.getElementById(anchor);if(el)el.scrollIntoView();else window.scrollTo(0,0)};
 window.addEventListener('hashchange',go);go();
 }
 </script>
@@ -748,9 +803,9 @@ window.addEventListener('hashchange',go);go();
       msg.textContent="";
       if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){msg.textContent="Please enter a valid email address.";return;}
       btn.disabled=true; btn.textContent="Joining…";
-      var body=new URLSearchParams(); body.append("entry.502304956",email); body.append("entry.242844810","open-site-blog");
+      var body=new URLSearchParams(); body.append("entry.502304956",email); body.append("entry.242844810",f.getAttribute("data-source")||"open-site");
       fetch(ACTION,{method:"POST",mode:"no-cors",body:body})
-        .then(function(){msg.textContent="You're on the list. We'll email you on 9 February.";f.reset();})
+        .then(function(){msg.textContent="You're on the list. Thank you.";f.reset();})
         .catch(function(){msg.textContent="That didn't go through. Please try again in a moment.";})
         .then(function(){btn.disabled=false;btn.innerHTML=label;});
     });
