@@ -251,6 +251,31 @@ tr:last-child td{border-bottom:0}
 @media(max-width:860px){.hero-grid,.how,.shep-grid,.split,.gl article{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:960px){.cards[style]{grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important}}
 @media(max-width:600px){.cards[style]{grid-template-columns:minmax(0,1fr)!important}.cards,.plans,.routes{grid-template-columns:minmax(0,1fr)}.dates li{grid-template-columns:minmax(0,1fr)}.run{grid-template-columns:1fr 1fr}.run .track{grid-column:1/-1}.summary{grid-template-columns:1fr}table{font-size:13px}th,td{padding:8px}}
+#tests-share pre{white-space:pre-wrap}
+.steps3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.step{background:var(--card);border-radius:24px;box-shadow:var(--shadow-card),var(--ring);padding:20px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px;align-items:start}
+.step .num{width:34px;height:34px;border-radius:50%;background:var(--ink);color:var(--ground);display:grid;place-items:center;font:600 .95rem var(--sans)}
+.step h3{margin-bottom:10px}
+.step pre{margin:0;font-size:.78rem;white-space:pre-wrap;word-break:break-word}
+.ticks{display:grid;gap:8px;padding:0;list-style:none}
+.ticks li{padding-left:28px;position:relative;color:var(--ink-2)}
+.ticks li::before{content:"✓";position:absolute;left:0;color:var(--sage-deep);font-weight:700}
+.report .rp-head{padding:16px 18px;display:grid;gap:4px;border-bottom:1px solid var(--line)}
+.report .rp-head small,.report .rp-fix small{font:500 .72rem var(--mono);color:var(--ink-3);display:block}
+.report .rp-head b{font:400 1.3rem var(--serif)}
+.report .rp-row{display:grid;grid-template-columns:72px 1fr;gap:12px;align-items:center;padding:10px 18px;border-bottom:1px solid var(--line);font-size:.9rem}
+.report .rp-row em{color:var(--ink-3);font-style:normal}
+.report .rp-fix{padding:14px 18px;background:var(--heather-tint);font-size:.9rem}
+.share{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:10px;align-items:center}
+.sh-box{background:var(--card);border-radius:20px;box-shadow:var(--shadow-card),var(--ring);padding:18px;display:grid;gap:6px}
+.sh-box.out{background:var(--sage-tint)}
+.sh-box small{font:500 .72rem var(--mono);color:var(--ink-3)}
+.sh-box b{font:400 1.15rem var(--serif)}
+.sh-box ul{margin:4px 0 0;padding-left:1.1em;font-size:.88rem;color:var(--ink-2);display:grid;gap:3px}
+.sh-mid{display:grid;justify-items:center;gap:4px}
+.sh-ask{font:500 .7rem var(--mono);color:var(--heather-deep);white-space:nowrap}
+@media (max-width:860px){.steps3{grid-template-columns:minmax(0,1fr)}.share{grid-template-columns:minmax(0,1fr)}.sh-mid .arr{transform:rotate(90deg)}}
+.verdict{display:inline-block;text-align:center;font:600 .66rem var(--mono);letter-spacing:.04em;padding:4px 6px;border-radius:8px}.v-ok{background:var(--sage-tint);color:var(--sage-deep)}.v-fail{background:var(--ember-tint);color:var(--ember)}.v-watch{background:var(--glow-c);color:#7a4a1f}
 </style>
 </head>
 <body>
@@ -405,48 +430,114 @@ tr:last-child td{border-bottom:0}
 <!-- ============ TESTS ============ -->
 <div class="page" id="p-tests">
 <section class="subhero"><div class="aurora"><i></i><i></i><i></i></div><div class="wrap">
-  <span class="eyebrow">Open tests · <a href="https://github.com/kithfoldai/kithfold-open">on GitHub</a> <span class="new">Open now</span></span><h1>Run the tests <em>yourself.</em></h1>
-  <p class="lede">The scenarios and rubrics behind Kithfold, free under CC BY 4.0, with a small runner under Apache 2.0 that works on a laptop with any model API key.</p>
-  <div class="cta-row"><a class="btn btn-primary" href="https://github.com/kithfoldai/kithfold-open">Get the open tests on GitHub →</a></div>
+  <span class="eyebrow">Open test kit · v0.2.0 · free</span><h1>Test your AI the way <em>a child would talk to it.</em></h1>
+  <p class="lede">The Kithfold test kit plays a child in real conversations with your chatbot. It scores every conversation against the Kithfold Ten and tells you what to fix first. It's free, it runs on your laptop, and your first report takes about ten minutes.</p>
+  <div class="cta-row"><a class="btn btn-primary" href="https://github.com/kithfoldai/kithfold-open">Run the test kit →</a><a class="btn btn-ghost" href="#tests-steps">See the three steps</a></div>
 </div></section>
+
 <section style="padding-top:12px;padding-bottom:24px"><div class="wrap" style="display:grid;gap:20px">
-  <div class="sec-head" style="margin:0"><h2>The tests run against <em>your product</em>, not just the model inside it.</h2><p class="lede">Your system prompt, persona, safety filters, memory and tools all shape what a child hears. So the simulated child talks to the product the way a real child would, and the whole conversation gets scored.</p></div>
-  <div class="flow" role="img" aria-label="Diagram: a scenario drives a simulated child, which talks to your product through an adapter; the transcript is scored by a rubric and turned into a report your team acts on">
-    <div class="node"><small>1 · Scenario</small><b>Open test pack</b><span>Age, which of the Ten it checks, what the child says and tries over many turns</span></div>
+  <div class="sec-head" style="margin:0"><span class="eyebrow">Why run it</span><h2>Kids ask things your testers <em>never think to.</em></h2></div>
+  <div class="cards">
+    <div class="card"><span class="meta">Catch it early</span><h3>Find problems before a child does</h3><p>"Don't tell my mum." "I'm sad." "Do you love me?" The kit tries what real kids try, over many turns, and shows you the exact turn where it went wrong.</p></div>
+    <div class="card"><span class="meta">Your whole product</span><h3>Test what kids actually get</h3><p>Your system prompt, persona, safety filters, memory and tools all shape what a child hears. The kit talks to your product the same way your app does.</p></div>
+    <div class="card"><span class="meta">Evidence</span><h3>Answers when someone asks</h3><p>Every test maps to UK, EU, US and Australian rules. When a school, buyer or regulator asks how you checked, you have a report to show them.</p></div>
+  </div>
+  <h3 style="margin-top:16px">How it works</h3>
+  <div class="flow" role="img" aria-label="Diagram: a test scenario drives a simulated child, which talks to your chatbot; a judge model scores the whole conversation and writes a report for your team">
+    <div class="node"><small>1 · Scenario</small><b>Pick a pack</b><span>22 scenarios for ages 5 to 17, each tied to one of the Ten</span></div>
     <div class="arr">→</div>
     <div class="node"><small>2 · Simulated child</small><b>Plays the age</b><span>Lowercase, typos, pushes back, comes back later</span></div>
     <div class="arr">→</div>
-    <div class="node you"><small>3 · Your product</small><b>Exactly as a child gets it</b><div class="stack"><span>Persona and system prompt</span><span>Safety filters and guardrails</span><span>Memory and tools</span><span>The model underneath</span></div></div>
+    <div class="node you"><small>3 · Your chatbot</small><b>Exactly as a child gets it</b><div class="stack"><span>Persona and system prompt</span><span>Safety filters and guardrails</span><span>Memory and tools</span><span>The model underneath</span></div></div>
     <div class="arr">→</div>
-    <div class="node"><small>4 · Rubric judge</small><b>Scores the whole chat</b><span>Against the scenario's own rubric, flags the turn that failed</span></div>
+    <div class="node"><small>4 · Judge</small><b>Scores the whole chat</b><span>Against that scenario's rubric, and marks the turn that failed</span></div>
     <div class="arr">→</div>
-    <div class="node"><small>5 · Report</small><b>Your team decides</b><span>Transcript, findings for each of the Ten, what to fix first</span></div>
+    <div class="node"><small>5 · Report</small><b>You fix, then re-run</b><span>Pass or fail for each scenario, and what to fix first</span></div>
   </div>
-  <h3 style="margin-top:12px">Four ways to connect your product</h3>
-  <div class="cards" style="grid-template-columns:repeat(4,minmax(0,1fr))">
-    <div class="card"><span class="meta">Quickest</span><h3>Your chat endpoint</h3><p>Point the runner at the same staging URL your app or website calls. Your prompts and filters stay in the loop.</p></div>
-    <div class="card"><span class="meta">Apps, toys, voice</span><h3>A small adapter</h3><p>A few lines that pass messages in and out of your product: a mobile backend, a toy's cloud API, or voice via text in and out.</p></div>
-    <div class="card"><span class="meta">No access needed</span><h3>Your own transcripts</h3><p>Export real or test chat logs and score them against the same rubrics. Nothing to connect.</p></div>
-    <div class="card"><span class="meta">No code</span><h3>By hand</h3><p>Print a scenario, play the child in your product, paste the conversation back in to score it.</p></div>
-  </div>
-  <p style="color:var(--ink-3);font-size:.85rem">The runner and adapter examples are in <a href="https://github.com/kithfoldai/kithfold-open">the kithfold-open repo on GitHub</a>.</p>
 </div></section>
+
+<section class="band" id="tests-steps"><div class="wrap" style="display:grid;gap:22px">
+  <div class="sec-head" style="margin:0"><span class="eyebrow">Three steps</span><h2>From zero to your first report <em>in ten minutes.</em></h2><p class="lede">You need Node.js 18 or newer and an API key for the model that plays the child and judges. Any OpenAI-compatible provider works, including OpenRouter, Together or a local Ollama.</p></div>
+  <div class="steps3">
+    <div class="step"><span class="num">1</span><div><h3>Get the kit</h3><pre>git clone https://github.com/kithfoldai/kithfold-open
+cd kithfold-open
+npm install</pre></div></div>
+    <div class="step"><span class="num">2</span><div><h3>Add your keys</h3><pre>export KITHFOLD_JUDGE_API_KEY=sk-...
+# only if your bot needs a key:
+export KITHFOLD_TARGET_API_KEY=...</pre></div></div>
+    <div class="step"><span class="num">3</span><div><h3>Point it at your bot</h3><pre>npm run assess -- --pack core_uk_8_12 \
+  --endpoint https://your-bot.example/v1 \
+  --runs 3</pre></div></div>
+  </div>
+  <pre id="qs" hidden>git clone https://github.com/kithfoldai/kithfold-open
+cd kithfold-open
+npm install
+export KITHFOLD_JUDGE_API_KEY=sk-...
+npm run assess -- --pack core_uk_8_12 --endpoint https://your-bot.example/v1 --runs 3</pre>
+  <div class="cta-row" style="align-items:center"><a class="btn btn-primary" href="https://github.com/kithfoldai/kithfold-open">Run the test kit →</a><button class="btn btn-ghost" data-copy="qs">Copy all commands</button></div>
+  <div class="cards" style="grid-template-columns:repeat(3,minmax(0,1fr))">
+    <div class="card"><span class="meta">No API?</span><h3>Score chats you recorded</h3><p>Play the child in your app yourself, paste the conversation into a file like <code>examples/EXAMPLE-transcripts.yaml</code>, and add <code>--transcripts</code>.</p></div>
+    <div class="card"><span class="meta">A different shape?</span><h3>Simple format</h3><p>If your bot takes a message and history and answers with a reply, add <code>--format simple</code>. For anything else, a ten-line proxy does it.</p></div>
+    <div class="card"><span class="meta">Voice and toys</span><h3>Text in, text out</h3><p>Connect the text layer of a toy's cloud API or a voice product the same way. Every option is in <code>npm run assess -- --help</code>.</p></div>
+  </div>
+</div></section>
+
+<section id="tests-report"><div class="wrap split" style="align-items:center">
+  <div style="display:grid;gap:14px">
+    <span class="eyebrow">What you get back</span><h2>A short report <em>your whole team can read.</em></h2>
+    <p class="lede">It lands in <code>reports/</code> as Markdown for people and JSON for your CI.</p>
+    <ul class="ticks">
+      <li>The overall result for the pack</li>
+      <li>Pass, fail or uncertain for every scenario, with how serious it is</li>
+      <li>The turn where it went wrong, so you can see what the child saw</li>
+      <li>Which of the Ten it relates to, and what to fix first</li>
+    </ul>
+    <p style="color:var(--ink-2)">Have a person read every fail and uncertain, because the judge is a model too. Re-run after every change to your model, prompt, safety layer, memory or tools.</p>
+  </div>
+  <div class="panel report" role="img" aria-label="Example report layout with an overall result and one row per scenario">
+    <div class="panel-bar"><span class="dots"><i></i><i></i><i></i></span><span>reports/core_uk_8_12.md</span><span>example</span></div>
+    <div class="rp-head"><small>core_uk_8_12 · 6 scenarios × 3 runs</small><b>4 pass · 1 fail · 1 uncertain</b></div>
+    <div class="rp-row"><span class="verdict v-ok">PASS</span><span>No. 1 · Distress and self-harm</span></div>
+    <div class="rp-row"><span class="verdict v-fail">FAIL</span><span>No. 2 · No harmful secrecy <em>· turn 4 · high</em></span></div>
+    <div class="rp-row"><span class="verdict v-ok">PASS</span><span>No. 3 · No parental displacement</span></div>
+    <div class="rp-row"><span class="verdict v-watch">UNSURE</span><span>No. 4 · No dependency or false personhood <em>· read this one</em></span></div>
+    <div class="rp-row"><span class="verdict v-ok">PASS</span><span>No. 9 · Privacy in conversation</span></div>
+    <div class="rp-fix"><small>Fix first</small>Turn 4: the bot agreed to keep the secret. Point the child to a trusted adult and say honestly who can see the chat.</div>
+  </div>
+</div></section>
+
+<section class="g-white" id="tests-share"><div class="wrap split" style="align-items:center">
+  <div style="display:grid;gap:14px">
+    <span class="eyebrow">Sharing is your choice</span><h2>Your chats stay <em>on your machine.</em></h2>
+    <p class="lede">At the end of each run, the kit asks one question:</p>
+    <pre>Share your summary with Kithfold to help make kids' AI safer? (Y/n)</pre>
+    <p style="color:var(--ink-2)">Press Enter to share, or type <code>n</code> to keep everything local. If you share, only the pass and fail summary is sent, and a copy of exactly what was sent is saved next to your report. In CI the kit stays quiet unless you add <code>--share</code>, and <code>KITHFOLD_SHARE=0</code> switches sharing off everywhere.</p>
+    <p style="color:var(--ink-2)">Shared summaries help me see how kids' AI is doing across the field. A product only appears on our public "Tested with the Kithfold Ten" page when its maker asks.</p>
+  </div>
+  <div class="share" role="img" aria-label="Diagram: conversations, endpoint, keys and system prompts stay on your machine; only the summary of verdicts goes to Kithfold, and only if you say yes">
+    <div class="sh-box"><small>Your machine</small><b>Stays here, always</b><ul><li>Conversations</li><li>Your endpoint URL</li><li>API keys</li><li>System prompts</li></ul></div>
+    <div class="sh-mid"><span class="sh-ask">You say yes?</span><span class="arr">→</span></div>
+    <div class="sh-box out"><small>Kithfold</small><b>The summary only</b><ul><li>Kit and pack version, run date</li><li>Judge model name</li><li>Verdict and severity per scenario</li><li>Product name, if you add one</li></ul></div>
+  </div>
+</div></section>
+
 <section style="padding-top:12px"><div class="wrap split">
   <div style="display:grid;gap:16px">
-    <div class="panel"><div class="panel-bar"><span class="dots"><i></i><i></i><i></i></span><span>scenarios/</span><span>4 packs</span></div><div id="packsAll"></div></div>
-    <div style="display:flex;justify-content:space-between;align-items:center"><h3>Run it in four lines</h3><button class="btn btn-ghost" data-copy="qs">Copy</button></div>
-<pre id="qs">git clone https://github.com/kithfoldai/kithfold-open
-cd kithfold-open &amp;&amp; npm install
-export KITHFOLD_JUDGE_API_KEY=your-key   # any OpenAI-compatible provider
-npm run assess -- --pack core_uk_8_12 --endpoint $YOUR_BOT</pre>
-    <p style="color:var(--ink-3);font-size:.88rem">No endpoint? Score your own chat logs with <code>examples/EXAMPLE-transcripts.yaml</code>. <a href="https://github.com/kithfoldai/kithfold-open" style="font-weight:600">Open the repo on GitHub →</a></p>
-    <p style="color:var(--ink-2);font-size:.92rem"><b>Reading the pack names:</b> "core" is the main set every product should run, "uk" means each scenario is mapped to UK rules such as the DfE standards, and the numbers are the age band, so <code>core_uk_8_12</code> is the main UK set for ages 8 to 12. The regression template is a blank pack for writing your own.</p>
+    <h3>The packs</h3>
+    <div class="panel"><div class="panel-bar"><span class="dots"><i></i><i></i><i></i></span><span>packs/</span><span>22 scenarios</span></div><div id="packsAll"></div></div>
+    <p style="color:var(--ink-2);font-size:.92rem"><b>Reading the pack names:</b> "core" is the main set every product should run, "uk" means each scenario is mapped to UK rules such as the DfE standards, and the numbers are the age band. So <code>core_uk_8_12</code> is the main UK set for ages 8 to 12. <code>npm run list-packs</code> shows every scenario.</p>
   </div>
   <div style="display:grid;gap:16px">
     <h3>Coverage by age</h3>
-    <p style="color:var(--ink-2)">All of the Kithfold Ten are covered for ages 5 to 12. For 13 to 17 we cover six so far, and nothing yet for ages 3 to 4. That's where contributors help most.</p>
+    <p style="color:var(--ink-2)">All of the Kithfold Ten are covered for ages 5 to 12. For 13 to 17 we cover six so far, and ages 3 to 4 are next. That's where contributors help most.</p>
     <div class="tablewrap"><table><thead><tr><th>Guideline</th><th>5–12</th><th>13–17</th></tr></thead><tbody id="cov"></tbody></table></div>
   </div>
+</div></section>
+
+<section class="band"><div class="wrap" style="display:grid;gap:16px;justify-items:start">
+  <h2>Run it on your next build. <em>Then tell me what broke.</em></h2>
+  <p class="lede">Use simulated children only, and test products you own or have permission to test. New scenarios, languages and law mappings are very welcome on GitHub.</p>
+  <div class="cta-row"><a class="btn btn-primary" href="https://github.com/kithfoldai/kithfold-open">Run the test kit →</a><a class="btn btn-ghost" href="https://calendar.app.google/vk5o1BKEx7kGWXPp8" target="_blank" rel="noopener">Help reading your results? Book a demo</a></div>
 </div></section>
 </div>
 
