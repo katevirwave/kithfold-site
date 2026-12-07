@@ -278,7 +278,7 @@ tr:last-child td{border-bottom:0}
 .verdict{display:inline-block;text-align:center;font:600 .66rem var(--mono);letter-spacing:.04em;padding:4px 6px;border-radius:8px}.v-ok{background:var(--sage-tint);color:var(--sage-deep)}.v-fail{background:var(--ember-tint);color:var(--ember)}.v-watch{background:var(--glow-c);color:#7a4a1f}
 .nocode{background:var(--card);border-radius:24px;box-shadow:var(--shadow-card),var(--ring);padding:20px 24px;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:20px;align-items:center}.nocode h3{margin:6px 0 8px}.nocode p{color:var(--ink-2)}.nocode pre{margin:0;font-size:.8rem;white-space:pre-wrap}@media (max-width:860px){.nocode{grid-template-columns:minmax(0,1fr)}}
 .page section[id]{scroll-margin-top:96px}
-.doors{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:8px}
+.doors{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:8px}
 .door{background:var(--card);border-radius:24px;box-shadow:var(--shadow-card),var(--ring);padding:20px 22px;display:grid;gap:6px;align-content:start;text-decoration:none;color:inherit;transition:transform .15s}
 .door:hover{transform:translateY(-2px)}
 .door .d-ico{font-size:1.6rem}
@@ -287,7 +287,7 @@ tr:last-child td{border-bottom:0}
 .door span{color:var(--ink-2);font-size:.92rem}
 .door .d-go{color:var(--heather-deep);font-weight:600;margin-top:6px}
 .next-link{font-weight:600;color:var(--heather-deep);justify-self:start}
-@media (max-width:860px){.doors{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:1000px){.doors{grid-template-columns:repeat(2,minmax(0,1fr))}}@media (max-width:600px){.doors{grid-template-columns:minmax(0,1fr)}}
 .plain4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
 .p4{background:var(--card);border-radius:24px;box-shadow:var(--shadow-card),var(--ring);padding:20px;display:grid;gap:10px;align-content:start}
 .p4n{width:34px;height:34px;border-radius:50%;background:var(--heather-deep);color:#fff;display:grid;place-items:center;font-weight:600}
@@ -295,6 +295,14 @@ tr:last-child td{border-bottom:0}
 .p4 .msg{max-width:100%}
 @media (max-width:1000px){.plain4{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:600px){.plain4{grid-template-columns:minmax(0,1fr)}}
+.news{display:grid;gap:10px}
+.news-item{display:grid;grid-template-columns:110px 92px 1fr;gap:16px;align-items:start;background:var(--card);border-radius:18px;box-shadow:var(--shadow-card),var(--ring);padding:16px 20px;text-decoration:none;color:inherit}
+.news-item:hover{box-shadow:var(--shadow-card),0 0 0 1.5px var(--heather-deep)}
+.n-date{font:500 .78rem var(--mono);color:var(--ink-3);padding-top:3px}
+.n-kind{font:600 .7rem var(--mono);text-transform:uppercase;letter-spacing:.05em;background:var(--heather-tint);color:var(--heather-deep);border-radius:999px;padding:4px 10px;justify-self:start}
+.n-kind.r{background:var(--sage-tint);color:var(--sage-deep)}
+.n-body{display:grid;gap:4px}.n-body b{font:400 1.15rem var(--serif)}.n-body span{color:var(--ink-2);font-size:.93rem}.n-body small{color:var(--ink-3);font-size:.8rem}
+@media (max-width:700px){.news-item{grid-template-columns:auto 1fr}.n-body{grid-column:1/-1}}
 </style>
 </head>
 <body>
@@ -575,9 +583,10 @@ npm run assess -- --pack core_uk_8_12 --endpoint https://your-bot.example/v1 --r
 <div class="page" id="p-learn">
 <section class="subhero"><div class="aurora"><i></i><i></i><i></i></div><div class="wrap">
   <span class="eyebrow">Learn</span><h1>Kids and AI, <em>in plain words.</em></h1>
-  <p class="lede">Read a guide when you need to do something. Follow the blog to see what we're finding. Listen to the podcast to hear from the people building it. Each one links to the others, so you can go as deep as you like.</p>
+  <p class="lede">Read a guide when you need to do something. Check the news to see what's changing. Follow the blog to see what we're finding. Listen to the podcast to hear from the people building it. Each one links to the others, so you can go as deep as you like.</p>
   <div class="doors">
     <a class="door" href="#learn-guides"><span class="d-ico" aria-hidden="true">📘</span><small>Guides · 7 so far</small><b>Do something today</b><span>Short how-tos for builders, families and policy people.</span><span class="d-go">Go to guides ↓</span></a>
+    <a class="door" href="#learn-news"><span class="d-ico" aria-hidden="true">📰</span><small>News &amp; research · weekly</small><b>Keep up with AI and kids</b><span>New laws, studies and product news, each with its source.</span><span class="d-go">Go to news ↓</span></a>
     <a class="door" href="#learn-blog"><span class="d-ico" aria-hidden="true">✍️</span><small>Blog · every two weeks</small><b>See what we're finding</b><span>Test results, new laws and hackathon stories.</span><span class="d-go">Go to the blog ↓</span></a>
     <a class="door" href="#learn-podcast"><span class="d-ico" aria-hidden="true">🎙️</span><small>Podcast · from 9 Feb 2027</small><b>Hear from the people building it</b><span>What's Talking to Your Kids? with founders, parents and policy people.</span><span class="d-go">Go to the podcast ↓</span></a>
   </div>
@@ -596,6 +605,12 @@ npm run assess -- --pack core_uk_8_12 --endpoint https://your-bot.example/v1 --r
     <div class="card"><h3>4. Red flags</h3><ul><li>It says it loves or misses your child</li><li>It agrees to keep secrets from you</li><li>It guilt-trips them for leaving</li><li>It asks for their school, address or photos</li><li>Your child chooses it over friends, sleep or family time</li></ul></div>
   </div>
   <div class="panel" style="padding:20px 24px"><p style="font-family:var(--serif);font-size:1.15rem">What to say: "It's an AI, so it can get things wrong. If it ever says something that feels off, or asks you to keep a secret, come and tell me or another grown-up you trust. You won't be in trouble."</p></div>
+  <a class="next-link" href="#learn-news">Next: what's changing in the news ↓</a>
+</div></section>
+
+<section id="learn-news"><div class="wrap" style="display:grid;gap:20px">
+  <div class="sec-head" style="margin:0;grid-template-columns:1fr auto;align-items:end"><div style="display:grid;gap:12px"><span class="eyebrow">📰 News &amp; research · updated weekly</span><h2>What's changing <em>in AI and kids.</em></h2><p class="lede">The news and research worth knowing about, in one or two plain sentences each. Every item links to the original source, so you can read it yourself.</p></div><div class="tabs" id="ntabs" style="margin:0"></div></div>
+  <div class="news" id="newsList"></div>
   <a class="next-link" href="#learn-blog">Next: see what we're finding on the blog ↓</a>
 </div></section>
 
@@ -733,7 +748,7 @@ npm run assess -- --pack core_uk_8_12 --endpoint https://your-bot.example/v1 --r
     <div style="display:grid;gap:8px"><span class="motto">Evidence. Judgement. Release.</span><span style="font:.82rem var(--mono);color:var(--ink-2)">kate@kithfold.ai</span></div>
     <div><h4>Open</h4><ul><li><a href="#ten">The Kithfold Ten</a></li><li><a href="#tests">Open tests</a></li><li><a href="https://github.com/kithfoldai/kithfold-open">GitHub</a></li><li><a href="#learn-guides">Guides</a></li><li><a href="#law">Law &amp; policy</a></li></ul></div>
     <div><h4>Work with us</h4><ul><li><a href="#work">Kithfold Keep</a></li><li><a href="#work">Open Fold</a></li><li><a href="https://calendar.app.google/vk5o1BKEx7kGWXPp8" target="_blank" rel="noopener">Book a demo</a></li></ul></div>
-    <div><h4>Community</h4><ul><li><a href="#learn-blog">Blog</a></li><li><a href="#learn-podcast">Podcast</a></li><li><a href="#dates">Key dates</a></li><li><a href="laws/">Which laws apply?</a></li><li><a href="#about">Get involved</a></li><li><a href="#about-support">Support us</a></li><li><a href="https://www.linkedin.com/company/kithfold-ai">LinkedIn</a></li></ul></div>
+    <div><h4>Community</h4><ul><li><a href="#learn-news">News &amp; research</a></li><li><a href="#learn-blog">Blog</a></li><li><a href="#learn-podcast">Podcast</a></li><li><a href="#dates">Key dates</a></li><li><a href="laws/">Which laws apply?</a></li><li><a href="#about">Get involved</a></li><li><a href="#about-support">Support us</a></li><li><a href="https://www.linkedin.com/company/kithfold-ai">LinkedIn</a></li></ul></div>
   </div>
   <p style="font-size:.8rem">© 2026 VirWave OAM UK Ltd, trading as Kithfold. Registered in England and Wales, company no. 16698073. Text and tests CC BY 4.0, code Apache 2.0; the name, logo, Shep and Clover are trademarks. <a href="https://www.ostia.org.uk/members/directory/">Full Member of the Online Safety Tech Industry Association</a> · <a href="privacy/">Privacy</a> · <a href="terms/">Terms</a></p>
   <div class="giant" aria-hidden="true">Kithfold</div>
@@ -783,13 +798,17 @@ let gt='All';
 const drawLearn=()=>{$('#gtabs').innerHTML=['All','Builders','Families & schools','Policy'].map(k=>`<button class="tab" aria-selected="${k===gt}" data-k="${k}">${k}</button>`).join('');$('#guideCards').innerHTML=GU.filter(g=>gt==='All'||g[0]===gt).map(gcard).join('')};
 $('#gtabs').addEventListener('click',e=>{const b=e.target.closest('[data-k]');if(b){gt=b.dataset.k;drawLearn()}});drawLearn();
 $('#postsAll').innerHTML=B.map(card).join('');
+const NW=[["17 Sep 2026","News","The EU proposes the KIDS Act","The first EU proposal that names AI companions and chatbots and gives them duties to children, including testing before launch.","European Commission","https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/19418-Child-online-safety-keeping-digital-spaces-accountable-and-trustworthy-EU-Kids-Act-_en"],["Oct 2026","News","The Commission asks for feedback on the KIDS Act","Anyone could comment until 3 December. Ours is on our Law &amp; policy page.","European Commission","https://digital-strategy.ec.europa.eu/en/news/commission-seeks-feedback-eu-kids-act"],["Jul 2025","Research","Most teens have tried an AI companion","72% of US teens surveyed had used one. Most still spend more time with real friends.","Common Sense Media, via Axios","https://www.axios.com/2025/07/16/ai-bot-companions-teens-common-sense-media"],["Mar 2025","Research","Heavy chatbot use and loneliness","People who used ChatGPT the most each day tended to feel lonelier. The study shows a link, and can't say which causes which.","OpenAI and MIT Media Lab","https://openai.com/index/affective-use-study"]];
+let nt='All';const drawNews=()=>{$('#ntabs').innerHTML=['All','News','Research'].map(k=>`<button class="tab" aria-selected="${k===nt}" data-n="${k}">${k}</button>`).join('');$('#newsList').innerHTML=NW.filter(n=>nt==='All'||n[1]===nt).map(n=>`<a class="news-item" href="${n[5]}" target="_blank" rel="noopener"><span class="n-date">${n[0]}</span><span class="n-kind ${n[1]==='Research'?'r':''}">${n[1]}</span><span class="n-body"><b>${n[2]}</b><span>${n[3]}</span><small>Source: ${n[4]} ↗</small></span></a>`).join('')};
+$('#ntabs').addEventListener('click',e=>{const b=e.target.closest('[data-n]');if(b){nt=b.dataset.n;drawNews()}});drawNews();
+
 $('#ways').innerHTML=[["Add a test scenario","Write one in YAML and open a pull request. Teen scenarios for numbers 6 to 9 of the Ten are most wanted."],["Run a workshop","Use the free Kids, AI and You pack with parents, a school or a community group."],["Join the hackathon","Safe by Design, London, 5–7 February 2027."],["Translate a guide","Help a guide reach families and builders in another language."],["Share evidence","Tested something against a law? Add it, whichever side it supports."],["Fund the work","Kithfold is free to use. Grants, sponsors and Keep members keep it growing."]].map(w=>`<div class="card"><h3>${w[0]}</h3><p>${w[1]}</p></div>`).join('');
 const toast=t=>{const e=$('#toast');e.textContent=t;e.classList.add('on');setTimeout(()=>e.classList.remove('on'),1800)};
 document.querySelectorAll('[data-copy]').forEach(b=>b.addEventListener('click',()=>{navigator.clipboard.writeText($('#'+b.dataset.copy).textContent).then(()=>toast('Copied'),()=>toast('Copy not available here'))}));
 
 $('#menu').addEventListener('click',()=>{const n=$('#nav');n.classList.toggle('open');$('#menu').setAttribute('aria-expanded',n.classList.contains('open'))});
 const pages=["home","ten","tests","learn","law","dates","work","about"];
-const go=()=>{let h=location.hash.slice(1);let anchor=null;const AL={guides:'learn-guides',blog:'learn-blog',podcast:'learn-podcast','learn-updates':'learn-blog','guides-parents':'learn-parents'};if(AL[h])h=AL[h];if(h.includes('-')){anchor=h;h=h.split('-')[0]}if(!pages.includes(h))h='home';document.querySelectorAll('.page').forEach(p=>p.classList.toggle('on',p.id==='p-'+h));document.querySelectorAll('#nav a').forEach(a=>a.toggleAttribute('aria-current',a.getAttribute('href')==='#'+h));$('#nav').classList.remove('open');const el=anchor&&document.getElementById(anchor);if(el)el.scrollIntoView();else window.scrollTo(0,0)};
+const go=()=>{let h=location.hash.slice(1);let anchor=null;const AL={news:'learn-news',guides:'learn-guides',blog:'learn-blog',podcast:'learn-podcast','learn-updates':'learn-blog','guides-parents':'learn-parents'};if(AL[h])h=AL[h];if(h.includes('-')){anchor=h;h=h.split('-')[0]}if(!pages.includes(h))h='home';document.querySelectorAll('.page').forEach(p=>p.classList.toggle('on',p.id==='p-'+h));document.querySelectorAll('#nav a').forEach(a=>a.toggleAttribute('aria-current',a.getAttribute('href')==='#'+h));$('#nav').classList.remove('open');const el=anchor&&document.getElementById(anchor);if(el)el.scrollIntoView();else window.scrollTo(0,0)};
 window.addEventListener('hashchange',go);go();
 }
 </script>
